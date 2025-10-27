@@ -1,0 +1,149 @@
+body{
+    background:linear-gradient(#f80040,#150941)
+}
+
+
+h1 {
+    font-family: "Open Sans", sans-serif;
+    text-align: center;
+    color: aliceblue;
+    font-size: 40px;
+    background-color:black
+    padding: 20px;
+
+}
+
+#about h2 {
+    color: rgb(51, 50, 50);
+}
+
+#about h2 {
+    font-family: "Open Sans", sans-serif;
+    margin: 30px;
+    color: beige
+}
+
+#about p {
+    width: 560px;
+    color: beige
+}
+#projects h2{
+    font-family: "Open Sans", sans-serif;
+    margin: 50px;
+    color: beige
+}
+
+#about p strong{
+    color: rgb(24, 24, 88)
+
+
+}
+  
+
+#contact h2{
+    font-family: "Open Sans", sans-serif;
+    margin: 50px;
+    color: beige;
+}
+#contactform {
+  font-family: "Open Sans", sans-serif;
+    text-align: center;
+    font-size: 17px;
+    border-style: solid;
+    margin: 50vh;
+    border-radius: 16px;
+    margin-bottom: 3px;
+    margin-top: 6px;
+    padding-bottom: 6px;
+    background-color: #8b939685;
+    
+}
+
+img{
+border: solid 3px;
+border-radius: 40%;
+
+
+}
+nav ul{
+    
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    background-color: rgba(40, 40, 39, 0.651);
+    padding: 10px;
+}
+  
+ #projects p{
+
+ color: beige;
+
+}
+footer p{
+   color: rgb(222, 222, 215); 
+}
+
+ 
+.comic-button {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  background-color: #ff5252;
+  border: 2px solid #000;
+  border-radius: 10px;
+  box-shadow: 5px 5px 0px #000;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.comic-button:hover {
+  background-color: #fff;
+  color: #ff5252;
+  border: 2px solid #ff5252;
+  box-shadow: 5px 5px 0px #ff5252;
+}
+
+.comic-button:active {
+  background-color: #150941;
+  box-shadow: none;
+  transform: translateY(4px);
+}
+
+
+button{
+display: inline-block;
+  padding: 10px 20px;
+  font-size: 17px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  background-color: #ff5252;
+  border: 2px solid #000;
+  border-radius: 10px;
+  box-shadow: 5px 5px 0px #000;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  margin: 10px;
+}
+ 
+
+ ul {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  background-color: #ff5252;
+  border: 2px solid #000;
+  border-radius: 10px;
+  box-shadow: 5px 5px 0px #000;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}

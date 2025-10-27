@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB DESIGN</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <h1>BIENVENUE SUR MON PORTFOLIO</h1>
+
+    <div class="nav">
+        <nav>
+            <ul>
+               <button class="#about">A propos de moi</button>
+               <button class="#projects">projets </button>
+               <button class="#contact">contact </button>
+            </ul>
+        </nav>
+    </div> 
+    <section id="about">
+        <h2>A PROPOS DE MOI</h2>
+
+        <img src="https://i.pinimg.com/736x/26/b4/7f/26b47f51a6fbc695d4818e3339c237a6.jpg" alt="Photo de profil" />
+
+        <p>Je m'appelle <strong>Romain BOUIX</strong>, je suis etudiant en première année en web design, je suis
+            curieux, créatif et motivé en conception graphique.</p>
+    </section> 
+
+    <section id="projects">
+        <h2>Mes projets</h2> 
+        <p>Découvrez mes <strong>projets</strong> réalisés au cours de mes études.
+
+    </section>
+
+<section id="contactform"> 
+<h3>CONTACTER MOI </h3>
+<form action="./register.php" method="post">
+<div>
+<label for="firstName">Nom</label><br>
+<input type="text" id="firstName" name="firstName" required />  
+</div>
+
+<div>
+<label for="email">Email :</label><br>
+<input type="email" id="email" name="email" required /> 
+</div>
+
+<div>
+<label for="message">message :</label><br>
+<textarea name="message" id="message" rows="4" cols="50"></textarea>
+</div>
+
+<input type="submit" value="S'inscrire" />
+
+
+</form>
+</section>
+    
+    <footer id="contact">
+        <h2>Contact</h2>
+        <p>Si vous avez des questions, n'hésitez pas a m'envoyer un email à :
+            <a href="mailto:rom.bx12@gmail.com"> rom.bx12@gmail.com</a>
+            <i class="fa-solid fa-envelope"></i>
+        <p>Voici mon numéro de téléphone <a href="tel:0687263389">06.87.26.33.89</a>
+            <i class="fa-solid fa-address-book"></i>
+        </p>
+
+<button class="comic-button"> CV</button>
+
+    </footer>
+
+</body>
+
+</html>
